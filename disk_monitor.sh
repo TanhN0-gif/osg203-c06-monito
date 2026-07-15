@@ -3,8 +3,8 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 DISK_LIMIT=80
 INODE_LIMIT=85
 LOG_FILE="/var/log/custom_monitor/alert.log"
-TELEGRAM_TOKEN="8621085698:AAHH6Cyg6FthJlC1FnvP9s34EPhwp3AvUSQ"
-CHAT_ID="5390101165"
+TELEGRAM_TOKEN="YOUR_TELEGRAM_BOT_TOKEN_HERE"
+CHAT_ID="YOUR_CHAT_ID_HERE"
 
 TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
 CURRENT_DISK=$(df -h / | awk 'NR==2 {print $5}' | sed 's/%//')
