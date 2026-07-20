@@ -23,5 +23,9 @@ sudo ./disk_monitor.sh
 
 3. Xem lại lịch sử nhật ký (Log):
 ```bash
-cat /var/log/custom_monitor/alert.log
+/tmp/disk_usage_history.txt
+```
+4. hiện thị lại lịch sử chạy:
+```bash
+/tmp/user_disk_history/<username>.txt
 ```
